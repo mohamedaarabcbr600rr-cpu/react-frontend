@@ -215,7 +215,8 @@
   "loadingPosts": "Loading posts...",
   "loadingMorePosts": "Loading more posts...",
   "seeMore": "See more",
-  "feedEnd": "You're all caught up 🎉"
+  "feedEnd": "You're all caught up 🎉",
+  "playStore": { "button": "Download on Google Play" }
 },
 
   

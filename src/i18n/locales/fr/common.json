@@ -214,7 +214,8 @@
   "loadingPosts": "Chargement des publications...",
   "loadingMorePosts": "Chargement des publications suivantes...",
   "seeMore": "Voir plus",
-  "feedEnd": "Vous avez tout vu 🎉"
+  "feedEnd": "Vous avez tout vu 🎉",
+  "playStore": { "button": "Télécharger sur Google Play" }
   },
 
   
