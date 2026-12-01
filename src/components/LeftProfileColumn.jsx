@@ -123,9 +123,10 @@ const LeftProfileColumn = ({
         </div>
       </div>
 
+      <PlayStoreBanner />
+
       <InviteEarnCard user={user} />
       <TopReferrers user={user} />
-      <PlayStoreBanner />
     </div>
   );
 };
